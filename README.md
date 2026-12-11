@@ -42,7 +42,7 @@ Laptop diagnostics and repair · OS reinstalls · malware removal · Arduino · 
 
 ## 📫 Reach me
 
-[LinkedIn](https://www.linkedin.com/in/deliver-doh) · deliverdy99@gmail.com · +233557136764
+[LinkedIn](https://www.linkedin.com/in/deliver-doh) · deliverdy99@gmail.com
  
 <!---
 ItsHim9/ItsHim9 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
