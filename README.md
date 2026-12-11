@@ -11,6 +11,7 @@ Aspiring **Systems Administrator**. I fix laptops for a living on campus, build 
 
 **Systems & Networking**
 Windows Server (Active Directory, DNS, DHCP, Group Policy) · Ubuntu · Fedora · Pop!_OS · VMs
+
 VLANs · inter-VLAN routing · subnetting/VLSM · NAT/PAT, in Cisco Packet Tracer and Huawei eNSP
 
 **Code**
