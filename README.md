@@ -24,14 +24,13 @@ Git · Docker · GitHub Actions · PowerShell · Pytest · Ruff · mypy · MySQL
 Laptop diagnostics and repair · OS reinstalls · malware removal · Arduino · relay and motor control
 
 ---
-
 ## 🚀 Things I've built
 
-- **Algorithmic Trading Research Platform** (Python, Pandas, Pytest) is a research system with an automated daily market-data pipeline covering ETFs, FX pairs and gold, run on a strict research process. *No live trading, just science.*
-- **Security Monitoring System** (LAMP) is a web app that tracks login activity and user-account events.
-- **HTU OneCampus** (Flutter, FastAPI, PostgreSQL, Docker) is a campus super-app design covering SSO, paperless registration, offline Moodle sync and QR exam verification. *In progress.*
-- **Gari-Stirring Machine** (Arduino) is a project where I coached a JHS team for GSTEP 2026 to build a machine that stirs gari automatically, so nobody has to stand over an open fire. It made the national final.
-
+- **[Smart-Bin](https://github.com/ItsHim9/smart-bin)** (Arduino, ultrasonic sensor, servo) is a touchless waste bin I built to teach embedded systems to kids at STEMize.
+- **[RGB DJ Deck](https://github.com/ItsHim9/rgb-dj-deck)** (Arduino, PWM) is a three-knob colour mixer I built as a hands-on STEM lesson.
+- **[Gari Processing Machine](https://github.com/ItsHim9/gari-processing-machine)** is a gas-heated, VSD-driven stirring machine I coached a JHS team to build for GSTEP 2026. It includes a write-up of what broke and what we learned.
+- **Algorithmic Trading Research Platform** (Python, Pandas, Pytest) is a research system with an automated daily market-data pipeline. *No live trading, just science.*
+- **HTU OneCampus** (Flutter, FastAPI, PostgreSQL, Docker) is a campus super-app design. *In progress.*
 ---
 
 ## 🌍 Off the keyboard
