@@ -21,7 +21,7 @@ Python · SQL · Java · C++ · PHP · JavaScript · Dart (Flutter) · Bash (lea
 Git · Docker · GitHub Actions · PowerShell · Pytest · Ruff · mypy · MySQL · PostgreSQL
 
 **Hardware & Electronics**
-Laptop diagnostics and repair · OS reinstalls · malware removal · Arduino · relay and motor control
+Laptop diagnostics and repair · OS reinstalls · malware removal · Arduino · sensors and servos · motor-drive (VSD) integration
 
 ---
 ## 🚀 Things I've built
