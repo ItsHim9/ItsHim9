@@ -9,18 +9,18 @@ Aspiring **Systems Administrator**. I fix laptops for a living on campus, build 
 
 ## 🛠️ What I work with
 
-**Systems & Networking:**
+**Systems & Networking:**  
 Windows Server (Active Directory, DNS, DHCP, Group Policy) · Ubuntu · Fedora · Pop!_OS · VMs
 
 VLANs · inter-VLAN routing · subnetting/VLSM · NAT/PAT, in Cisco Packet Tracer and Huawei eNSP
 
-**Code:**
+**Code:**  
 Python · SQL · Java · C++ · PHP · JavaScript · Dart (Flutter) · Bash (learning)
 
-**Tools:**
+**Tools:**  
 Git · Docker · GitHub Actions · PowerShell · Pytest · Ruff · mypy · MySQL · PostgreSQL
 
-**Hardware & Electronics:**
+**Hardware & Electronics:**  
 Laptop diagnostics and repair · OS reinstalls · malware removal · Arduino · sensors and servos · motor-drive (VSD) integration
 
 ---
