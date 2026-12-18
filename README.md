@@ -29,7 +29,7 @@ Laptop diagnostics and repair · OS reinstalls · malware removal · Arduino · 
 - **[Smart-Bin](https://github.com/ItsHim9/smart-bin)** (Arduino, ultrasonic sensor, servo) is a touchless waste bin I built to teach embedded systems to kids at STEMize.
 - **[RGB DJ Deck](https://github.com/ItsHim9/rgb-dj-deck)** (Arduino, PWM) is a three-knob colour mixer I built as a hands-on STEM lesson.
 - **[Gari Processing Machine](https://github.com/ItsHim9/gari-processing-machine)** is a gas-heated, VSD-driven stirring machine I coached a JHS team to build for GSTEP 2026. It includes a write-up of what broke and what we learned.
-- **Algorithmic Trading Research Platform** (Python, Pandas, Pytest) is a research system with an automated daily market-data pipeline. *No live trading, just science.*
+- **Algorithmic Trading Research Platform** (Python, Pandas, Pytest) is a research system with an automated daily market-data pipeline. *No live trading, just science.* (private repo, happy to walk through it)
 - **HTU OneCampus** (Flutter, FastAPI, PostgreSQL, Docker) is a campus super-app design. *In progress.*
 ---
 
